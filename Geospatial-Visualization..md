@@ -1,1 +1,2 @@
-This is where I'll describe some work
+As of 4/21/18, it's looking like we'll be able to take the KDD data, render it on a map (keying off of city names) and see how parameters change over time.  One thing we might want to try, is refactoring a dataframe to make it really wide such that you the regular fields for a given city, plus a bunch for the cities nearest neighbor to the west, plus fields for its neighbor to the east, etc.  The best time to do this would probably be after we've done some conventional feature engineering, to reduce the number of feature per city. 
+
