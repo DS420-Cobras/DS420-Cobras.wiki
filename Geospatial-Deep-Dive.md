@@ -22,8 +22,8 @@ Notes
   - Satellite basemap lets you see which points are forest, farm, arid, city environments. 
 Could add a "terrain_type" field.
 
-|station_id      |longitude  |latitude   |StationType|SubType|terrain_type|environment|
-|----------------|-----------|-----------|-----------|-------|------------|-----------|
-|shunyi_meo      |116.6152778|40.12666667|meo        |na     | mountains  |forest     |
-|beijing_grid_001|115        |39.1       |grid       |na     | hills      |arid       |
-|dongsi_aq       |116.417    |39.929     |aq         |Urban  | flat       |farm       |
+|station_id      |long. |lat. |Type|SubType|terrain  |environment|
+|----------------|------|-----|----|-------|---------|-----------|
+|shunyi_meo      |116.61|40.12|meo |na     |mountains|forest     |
+|beijing_grid_001|115.00|39.1 |grid|na     |hills    |arid       |
+|dongsi_aq       |116.41|39.92|aq  |Urban  |flat     |farm       |
