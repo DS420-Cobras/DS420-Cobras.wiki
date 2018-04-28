@@ -14,6 +14,9 @@ Notes
 |Beijing |meo |18   |
 |Beijing |grid|651  |
 |Beijing |aq  |35   |
+|London  |aq  |24   |
+|London  |grid|860  |
+|London  |meo |none |
 
 - Can visualize all points together, colored based on station type (grid vs. meo vs. dq)
 - PowerBI/esri lets us see each point type with a distinct color
